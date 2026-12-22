@@ -61,7 +61,8 @@ were planned beforehand, and a second Claude session asked them. The page is
 - **Each box lasts two seconds,** because he moves.
 - **The first film's date:** the museum's record says November 20, 1945. The defendants pleaded on
   November 21, so the page says the 21st, and why.
-- **The films have sound and no captions.** The museum's records don't offer any.
+- **The films have sound, and there are no captions here.** Someone who can't hear them has only the
+  sentence under each sequence.
 - **Five films, not all of them.** The museum holds many more of the trial.
 - **The films** play from the museum. To the best of its knowledge they're in the public domain, and it
   asks for no permission to use them.
