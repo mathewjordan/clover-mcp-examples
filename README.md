@@ -7,7 +7,7 @@ Test pages made in conversations with Claude, using the MCP server of
 | Example | Folder | State |
 | --- | --- | --- |
 | [Down the Tōkaidō with Hokusai](https://mathewjordan.github.io/clover-mcp-examples/tokaido/) | `tokaido` | [Made on December 21, 2026](tokaido/prompts.md) |
-| James Turner, organizing and teaching | `james-turner` | Not made yet |
+| [James Turner, organizing and teaching](https://mathewjordan.github.io/clover-mcp-examples/james-turner/) | `james-turner` | [Made on December 22, 2026](james-turner/prompts.md) |
 | Hemingway in the First World War | `hemingway-1918` | Not made yet |
 | Hermann Göring on film at Nuremberg | `nuremberg` | Not made yet |
 

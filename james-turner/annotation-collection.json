@@ -1,0 +1,97 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection.json",
+  "type": "AnnotationCollection",
+  "label": { "en": ["James Turner"] },
+  "total": 7,
+  "first": {
+    "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1",
+    "type": "AnnotationPage",
+    "items": [
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1/magazine",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "label": { "en": ["Facing reporters and film cameras"] },
+        "body": { "type": "TextualBody", "format": "text/plain", "value": "Facing reporters and film cameras" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/magazine", "type": "Canvas", "partOf": [{ "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/manifest.json", "type": "Manifest" }] },
+          "selector": { "type": "FragmentSelector", "value": "xywh=394,14,130,208" }
+        }
+      },
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1/exhibit",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "label": { "en": ["Talking with a man in a white hat"] },
+        "body": { "type": "TextualBody", "format": "text/plain", "value": "Talking with a man in a white hat" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/exhibit", "type": "Canvas", "partOf": [{ "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/manifest.json", "type": "Manifest" }] },
+          "selector": { "type": "FragmentSelector", "value": "xywh=336,38,100,150" }
+        }
+      },
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1/press-b51b6896",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "label": { "en": ["Heads down over a booklet"] },
+        "body": { "type": "TextualBody", "format": "text/plain", "value": "Heads down over a booklet" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": "https://api.dc.library.northwestern.edu/api/v2/file-sets/9131d615-a11e-4e1b-b20b-0ae45f45ab4b?as=iiif", "type": "Canvas", "partOf": [{ "id": "https://api.dc.library.northwestern.edu/api/v2/works/b51b6896-0ed7-4461-bc6c-e42ffafbce7d?as=iiif", "type": "Manifest" }] },
+          "selector": { "type": "FragmentSelector", "value": "xywh=1376,1261,368,741" }
+        }
+      },
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1/press-6859b972",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "label": { "en": ["Surrounded outside the Business Office"] },
+        "body": { "type": "TextualBody", "format": "text/plain", "value": "Surrounded outside the Business Office" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": "https://api.dc.library.northwestern.edu/api/v2/file-sets/12126826-0858-49ea-98a6-e945521c8613?as=iiif", "type": "Canvas", "partOf": [{ "id": "https://api.dc.library.northwestern.edu/api/v2/works/6859b972-6953-4e96-80af-ba7088d7d831?as=iiif", "type": "Manifest" }] },
+          "selector": { "type": "FragmentSelector", "value": "xywh=1177,1074,224,623" }
+        }
+      },
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1/hinz-4e70ea54",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "label": { "en": ["On the steps above the crowd"] },
+        "body": { "type": "TextualBody", "format": "text/plain", "value": "On the steps above the crowd" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": "https://api.dc.library.northwestern.edu/api/v2/file-sets/fd9e70a3-6195-4836-ac51-df1fa94bb8c6?as=iiif", "type": "Canvas", "partOf": [{ "id": "https://api.dc.library.northwestern.edu/api/v2/works/4e70ea54-23b5-497e-9c2f-bed695a082d1?as=iiif", "type": "Manifest" }] },
+          "selector": { "type": "FragmentSelector", "value": "xywh=1389,972,405,887" }
+        }
+      },
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1/lecture-202da601",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "label": { "en": ["Making a point at the lectern"] },
+        "body": { "type": "TextualBody", "format": "text/plain", "value": "Making a point at the lectern" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": "https://api.dc.library.northwestern.edu/api/v2/file-sets/88c76655-e29d-4489-b45c-0a6bf08587aa?as=iiif", "type": "Canvas", "partOf": [{ "id": "https://api.dc.library.northwestern.edu/api/v2/works/202da601-02ac-4a4f-b32e-b2902abb3a43?as=iiif", "type": "Manifest" }] },
+          "selector": { "type": "FragmentSelector", "value": "xywh=18,270,1097,882" }
+        }
+      },
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection/1/lecture-646692ed",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "label": { "en": ["Pausing at the blackboard"] },
+        "body": { "type": "TextualBody", "format": "text/plain", "value": "Pausing at the blackboard" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": "https://api.dc.library.northwestern.edu/api/v2/file-sets/b3e4fa9c-1073-43f9-911b-19da3ea3f069?as=iiif", "type": "Canvas", "partOf": [{ "id": "https://api.dc.library.northwestern.edu/api/v2/works/646692ed-4f12-4ccf-b6f0-cefe6d01db43?as=iiif", "type": "Manifest" }] },
+          "selector": { "type": "FragmentSelector", "value": "xywh=459,342,935,857" }
+        }
+      }
+    ]
+  }
+}

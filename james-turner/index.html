@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>James Turner</title>
+    <script src="https://cdn.jsdelivr.net/npm/@nulib/clover@4.16.5/dist/web-components/index.umd.js"></script>
+    <style>
+      /* Clover's text takes the page's font: change it here. */
+      html {
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      /* A title's and a paragraph's room is the layout's, not the browser's. */
+      @layer clover {
+        :where(h1, h2, h3, h4, h5, h6, p) {
+          margin: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <clover-viewer
+        iiif-content="https://mathewjordan.github.io/clover-mcp-examples/james-turner/annotation-collection.json"
+        template="gallery">
+      </clover-viewer>
+    </main>
+  </body>
+</html>
