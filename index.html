@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clover MCP examples</title>
+    <meta
+      name="description"
+      content="Test pages made in conversations with Claude, using Clover's MCP server for IIIF."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --muted: light-dark(#595959, #b4b4b4);
+        --link: light-dark(#0b57a4, #8ec5ff);
+        --edge: light-dark(#d4d4d4, #4a4a4a);
+      }
+
+      html {
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 4.236rem 1.618rem;
+      }
+
+      h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(1.75rem, 6vw, 2.618rem);
+        line-height: 1.2;
+      }
+
+      h2 {
+        margin: 0 0 0.382rem;
+        font-size: 1.25rem;
+        line-height: 1.3;
+      }
+
+      p {
+        margin: 0 0 1rem;
+      }
+
+      a {
+        color: var(--link);
+        text-underline-offset: 0.2em;
+      }
+
+      a:focus-visible {
+        outline: 3px solid var(--link);
+        outline-offset: 3px;
+      }
+
+      ul {
+        margin: 2.618rem 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      li {
+        padding: 1.618rem 0;
+        border-top: 1px solid var(--edge);
+      }
+
+      li p {
+        margin: 0;
+      }
+
+      .state,
+      footer {
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Clover MCP examples</h1>
+      <p>
+        Test pages made in conversations with Claude, using the MCP server of
+        <a href="https://clover.iiif.library.northwestern.edu/">Clover</a>, an
+        open IIIF viewer.
+      </p>
+      <!-- `role` keeps this a list in Safari, which drops one with no bullets. -->
+      <ul role="list">
+        <li>
+          <h2>Down the Tōkaidō with Hokusai</h2>
+          <p>
+            Ten of the Thirty-six Views of Mount Fuji, in the order the road
+            from Edo to Kyoto meets them.
+          </p>
+          <p class="state">Not made yet</p>
+        </li>
+        <li>
+          <h2>James Turner, organizing and teaching</h2>
+          <p>
+            One activist and scholar, found in each of several holders’
+            photographs, as an annotation collection.
+          </p>
+          <p class="state">Not made yet</p>
+        </li>
+        <li>
+          <h2>Hemingway in the First World War</h2>
+          <p>His journey in 1918, told in photographs and mapped.</p>
+          <p class="state">Not made yet</p>
+        </li>
+        <li>
+          <h2>Hermann Göring on film at Nuremberg</h2>
+          <p>One defendant, followed shot by shot through the trial’s footage.</p>
+          <p class="state">Not made yet</p>
+        </li>
+      </ul>
+      <footer>
+        <p>
+          Pictures and films stay with the institutions that hold them. These
+          pages point to them, and keep no copies.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
