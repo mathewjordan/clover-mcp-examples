@@ -1,0 +1,985 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/navplace/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Hemingway in Italy, 1918"
+    ]
+  },
+  "behavior": [
+    "individuals"
+  ],
+  "navPlace": {
+    "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/route",
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/route/line",
+        "type": "Feature",
+        "properties": {
+          "label": {
+            "en": [
+              "The route in Italy, in order (straight lines between stops)"
+            ]
+          }
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              9.1863137,
+              45.4638612
+            ],
+            [
+              11.3553593,
+              45.7113511
+            ],
+            [
+              12.5132561,
+              45.6457471
+            ],
+            [
+              9.1863137,
+              45.4638612
+            ],
+            [
+              8.5390268,
+              45.8837277
+            ],
+            [
+              9.1863137,
+              45.4638612
+            ],
+            [
+              11.7343807,
+              45.767146
+            ],
+            [
+              9.1863137,
+              45.4638612
+            ],
+            [
+              12.2455414,
+              45.6658505
+            ],
+            [
+              15.2830191,
+              37.8512218
+            ],
+            [
+              8.9338624,
+              44.40726
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/1",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 755,
+      "label": {
+        "en": [
+          "Bordeaux, about 3 June 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "Hemingway landed here on the French liner Chicago, one of a party of new Red Cross drivers. The day is an estimate, from a sailing on 24 May and a ten-day crossing."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Red Cross recreation hut at Base Hospital No. 6, near Bordeaux, 30 October 1918. <a href=\"https://www.loc.gov/item/2017682803/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/1/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/1/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/1",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/anrc/17800/17813v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 755
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/2",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 701,
+      "label": {
+        "en": [
+          "Paris, early June 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "A night train brought the drivers from Bordeaux to Paris. They stayed only briefly before leaving for Milan from the Gare de Lyon, on 5 or 6 June."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>American Red Cross ambulance drivers in a Paris street, 13 December 1918. <a href=\"https://www.loc.gov/item/2017683351/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/2/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/2/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/2",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/anrc/18300/18368v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 701
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/3",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 747,
+      "label": {
+        "en": [
+          "Milan, about 6 June 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "On 7 June a munitions factory blew up at Bollate, outside the city. Hemingway, just arrived, was sent to help recover the dead."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>American Red Cross ambulance in front of the Galleria, Milan, ca. 1918. <a href=\"https://www.loc.gov/item/2017672692/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/3",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/3/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "3. Milan"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                9.1863137,
+                45.4638612
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/3/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/3/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/3",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/anrc/06800/06888v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 747
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/4",
+      "type": "Canvas",
+      "width": 760,
+      "height": 1221,
+      "label": {
+        "en": [
+          "Schio, from about 9 June 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "He joined Ambulance Section 4, stationed in this town below the mountains. It was too far from the fighting for him, and within two weeks he had left for the Piave."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Hemingway in an American Red Cross ambulance, Italy, 1918; the record does not say where. <a href=\"https://docsteach.org/document/ernest-hemingway-in-an-american-red-cross-ambulance/\">JFK Library, EH 10042P</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/4",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/4/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "4. Schio"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                11.3553593,
+                45.7113511
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/4/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/4/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/4",
+              "body": {
+                "id": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Hemingway_Ambulance.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 760,
+                "height": 1221
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/5",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 746,
+      "label": {
+        "en": [
+          "Fossalta di Piave, 22 June to 8 July 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "He carried chocolate and cigarettes to the soldiers in the trenches along the river. On the night of 8 July an Austrian mortar shell burst near him, wounding both his legs."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>First line trench on the Piave, received 31 August 1918; not identified as Fossalta. <a href=\"https://www.loc.gov/item/2017674903/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/5",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/5/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "5. Fossalta di Piave"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                12.5132561,
+                45.6457471
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/5/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/5/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/5",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/anrc/09100/09125v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 746
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/6",
+      "type": "Canvas",
+      "width": 819,
+      "height": 1024,
+      "label": {
+        "en": [
+          "Milan, the Red Cross hospital, 17 July 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "After about five days in a field hospital he came by train to the American Red Cross hospital at Via Cesare Cantù 4. His knee was operated on in August, and he fell in love with a nurse, Agnes von Kurowsky."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Hemingway on the hospital's roof balcony, 1918. <a href=\"https://www.loc.gov/item/2022651785/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/6",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/6/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "6. Milan, the Red Cross hospital"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                9.1863137,
+                45.4638612
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/6/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/6/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/6",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/07800/07848v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 819,
+                "height": 1024
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/7",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 760,
+      "label": {
+        "en": [
+          "Stresa, late September 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "Still walking with a stick, he went on leave to this resort on Lake Maggiore. He wrote to his parents from here on 29 September."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Isola Bella and Stresa, between ca. 1890 and ca. 1900. <a href=\"https://www.loc.gov/item/2001700875/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/7",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/7/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "7. Stresa"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                8.5390268,
+                45.8837277
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/7/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/7/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/7",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/06500/06535v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 760
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/8",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 797,
+      "label": {
+        "en": [
+          "Milan again, by 15 October 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "He was back at the hospital by mid-October, as his letters show. Agnes left for duty in Florence on 15 October."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Hospital and ambulance staff in Milan, with Hemingway and Agnes von Kurowsky, 1918. <a href=\"https://www.loc.gov/item/2022651783/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/8",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/8/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "8. Milan again"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                9.1863137,
+                45.4638612
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/8/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/8/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/8",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/07800/07845v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 797
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/9",
+      "type": "Canvas",
+      "width": 2560,
+      "height": 1898,
+      "label": {
+        "en": [
+          "Bassano, late October 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "He returned to the front below Monte Grappa as the last Italian offensive began. Within days he had jaundice."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Place Victor Emmanuel, Bassano, by Fernand Cuville, 31 May 1918. <a href=\"https://commons.wikimedia.org/wiki/File:Place_Victor_Emmanuel_-_A19557.jpg\">Musée départemental Albert-Kahn</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/9",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/9/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "9. Bassano"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                11.7343807,
+                45.767146
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/9/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/9/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/9",
+              "body": {
+                "id": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Place_Victor_Emmanuel_-_A19557.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2560,
+                "height": 1898
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/10",
+      "type": "Canvas",
+      "width": 760,
+      "height": 1281,
+      "label": {
+        "en": [
+          "Milan, about 27 October 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "Ill with jaundice, he went back to the hospital in Milan. He was still recovering when the war in Italy ended in early November."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Studio portrait in uniform, Milan, 1918. <a href=\"https://docsteach.org/document/ernest-hemingway-portrait/\">JFK Library, EH 2723P</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/10",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/10/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "10. Milan, with jaundice"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                9.1863137,
+                45.4638612
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/10/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/10/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/10",
+              "body": {
+                "id": "https://upload.wikimedia.org/wikipedia/commons/f/f1/EH2723PMilan1918.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 760,
+                "height": 1281
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/11",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 746,
+      "label": {
+        "en": [
+          "Treviso, about 9 December 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "He traveled to see Agnes, who was nursing at a hospital near the city. The JFK Library calls it their final meeting."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Treviso after the bombing; Red Cross photograph received April 1920. <a href=\"https://www.loc.gov/item/2017676905/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/11",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/11/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "11. Treviso"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                12.2455414,
+                45.6658505
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/11/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/11/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/11",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/anrc/11100/11159v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 746
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/12",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 737,
+      "label": {
+        "en": [
+          "Taormina, late December 1918"
+        ]
+      },
+      "summary": {
+        "en": [
+          "He stayed in Sicily as the guest of Jim Gamble, a Red Cross captain. Accounts of the visit run from a week to sixteen days, and little is known of it."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Children of the Taormina Seaside Camp, ca. 1918. <a href=\"https://www.loc.gov/item/2017675178/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/12",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/12/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "12. Taormina"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                15.2830191,
+                37.8512218
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/12/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/12/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/12",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/anrc/09400/09401v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 737
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/13",
+      "type": "Canvas",
+      "width": 1024,
+      "height": 747,
+      "label": {
+        "en": [
+          "Genoa, 4 January 1919"
+        ]
+      },
+      "summary": {
+        "en": [
+          "He sailed for home on the Giuseppe Verdi, though the JFK Library puts the sailing later in January. He landed in New York on 21 January."
+        ]
+      },
+      "requiredStatement": {
+        "label": {
+          "en": [
+            "Picture"
+          ]
+        },
+        "value": {
+          "en": [
+            "<span>Lighters unloading at the American Red Cross warehouse, Genoa, ca. 1918. <a href=\"https://www.loc.gov/item/2017672720/\">Library of Congress</a></span>"
+          ]
+        }
+      },
+      "navPlace": {
+        "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/13",
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/place/13/f",
+            "type": "Feature",
+            "properties": {
+              "label": {
+                "en": [
+                  "13. Genoa"
+                ]
+              }
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                8.9338624,
+                44.40726
+              ]
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/13/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/13/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/hemingway-1918/canvas/13",
+              "body": {
+                "id": "https://tile.loc.gov/storage-services/service/pnp/anrc/06900/06916v.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1024,
+                "height": 747
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
