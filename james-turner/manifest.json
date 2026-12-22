@@ -1,0 +1,99 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/manifest.json",
+  "type": "Manifest",
+  "label": { "en": ["James Turner with others, 1968: two photographs"] },
+  "items": [
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/magazine",
+      "type": "Canvas",
+      "width": 810,
+      "height": 468,
+      "label": { "en": ["James Turner, center, speaks to reporters in front of the Bursar's Office in 1968."] },
+      "metadata": [
+        { "label": { "en": ["Caption"] }, "value": { "en": ["James Turner, center, speaks to reporters in front of the Bursar's Office in 1968."] } },
+        { "label": { "en": ["Holder"] }, "value": { "en": ["James Sweet Collection, Northwestern University Archives"] } },
+        { "label": { "en": ["Link"] }, "value": { "en": ["<a href=\"https://magazine.northwestern.edu/people/activist-scholar-james-turner-passes-obituary-bursars-office-takeover-africana-black-studies\">Northwestern Magazine</a>"] } }
+      ],
+      "homepage": [
+        { "id": "https://magazine.northwestern.edu/people/activist-scholar-james-turner-passes-obituary-bursars-office-takeover-africana-black-studies", "type": "Text", "label": { "en": ["Northwestern Magazine"] }, "format": "text/html" }
+      ],
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/page/magazine",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/painting/magazine",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/magazine",
+              "body": { "id": "https://magazine.northwestern.edu/assets/Online-Exclusives/James-Turner-obit/James-Turner-1-810-x-468.jpg", "type": "Image", "format": "image/jpeg", "width": 810, "height": 468 }
+            }
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/marks/magazine",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/mark/magazine",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": { "type": "TextualBody", "format": "text/plain", "value": "James Turner. The caption places him in the center." },
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/magazine#xywh=394,14,130,208"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/exhibit",
+      "type": "Canvas",
+      "width": 480,
+      "height": 350,
+      "label": { "en": ["Officer Deeze, Harold Daniels, James Turner, May 3, 1968"] },
+      "metadata": [
+        { "label": { "en": ["Caption"] }, "value": { "en": ["Officer Deeze, Harold Daniels, James Turner, May 3, 1968"] } },
+        { "label": { "en": ["Description on the page"] }, "value": { "en": ["The image includes from left to right, Officer Venice Deeze, a friend to black students at Northwestern, Harold Daniels, and James Turner."] } },
+        { "label": { "en": ["Holder"] }, "value": { "en": ["Northwestern University Archives (inferred: the page gives no credit for this picture)"] } },
+        { "label": { "en": ["Link"] }, "value": { "en": ["<a href=\"https://www.bursars1968.northwestern.edu/resources/photographs/\">Northwestern's 1968 takeover site</a>"] } }
+      ],
+      "homepage": [
+        { "id": "https://www.bursars1968.northwestern.edu/resources/photographs/", "type": "Text", "label": { "en": ["Northwestern's 1968 takeover site"] }, "format": "text/html" }
+      ],
+      "items": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/page/exhibit",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/painting/exhibit",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/exhibit",
+              "body": { "id": "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/a/2051/files/2017/12/0008_720x350-26kl28n-480x350.jpg", "type": "Image", "format": "image/jpeg", "width": 480, "height": 350 }
+            }
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/marks/exhibit",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/mark/exhibit",
+              "type": "Annotation",
+              "motivation": "commenting",
+              "body": { "type": "TextualBody", "format": "text/plain", "value": "James Turner. The description places him third from the left." },
+              "target": "https://mathewjordan.github.io/clover-mcp-examples/james-turner/canvas/exhibit#xywh=336,38,100,150"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
