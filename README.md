@@ -6,12 +6,12 @@ Test pages made in conversations with Claude, using the MCP server of
 
 | Example | Folder | State |
 | --- | --- | --- |
-| Down the Tōkaidō with Hokusai | `tokaido` | Not made yet |
+| [Down the Tōkaidō with Hokusai](https://mathewjordan.github.io/clover-mcp-examples/tokaido/) | `tokaido` | [Made on December 21, 2026](tokaido/prompts.md) |
 | James Turner, organizing and teaching | `james-turner` | Not made yet |
 | Hemingway in the First World War | `hemingway-1918` | Not made yet |
 | Hermann Göring on film at Nuremberg | `nuremberg` | Not made yet |
 
-Each folder will hold:
+Each folder holds, once its page is made:
 
 - `index.html`, the page, which works by itself
 - `clover-layout.json`, the page's layout, to attach to a conversation and change it
